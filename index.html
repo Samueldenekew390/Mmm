@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canada Immigration Portal — Application Status &amp; Information</title>
+    <meta
+      name="description"
+      content="Independent Canada immigration information and application status confirmation portal powered by Supabase."
+    />
+    <meta property="og:title" content="Canada Immigration Portal" />
+    <meta
+      property="og:description"
+      content="Explore Canadian cities, settlement insights, and real-time public application confirmation records."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation (3-Zone Top Bar Contract) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-link">
+          <svg
+            class="brand-flag"
+            viewBox="0 0 64 32"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="Flag of Canada"
+            role="img"
+          >
+            <rect width="64" height="32" fill="#ffffff" />
+            <rect width="16" height="32" fill="#c8102e" />
+            <rect x="48" width="16" height="32" fill="#c8102e" />
+            <path
+              fill="#c8102e"
+              d="M32 5.2l1.8 4.4 3.4-.9-1.4 4.7 3.6-1.3-.8 2.3 3.7 1.7-1.4 1.6.9 2.4-4.7-.5.5 2.4-4.1-.7-.2 5h-2.6l-.2-5-4.1.7.5-2.4-4.7.5.9-2.4-1.4-1.6 3.7-1.7-.8-2.3 3.6 1.3-1.4-4.7 3.4.9z"
+            />
+          </svg>
+          <span>Canada Immigration Portal</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#home" class="nav-link is-active">Home</a>
+          <a href="#about-canada" class="nav-link">About Canada</a>
+          <a href="#cities" class="nav-link">Cities</a>
+          <a href="#application-status" class="nav-link">Application Status</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="/admin.html" class="btn btn-navy header-cta">Admin Portal</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about-canada" class="mobile-nav-link">About Canada</a></li>
+          <li><a href="#cities" class="mobile-nav-link">Cities</a></li>
+          <li><a href="#application-status" class="mobile-nav-link">Application Status</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="/admin.html" class="btn btn-navy" style="width: 100%;">Admin Portal</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-media">
+          <img
+            src="/src/assets/images/hero_canada_rockies_1795679886004.jpg"
+            alt="Scenic Canadian Rocky Mountains and glacial alpine lake"
+            class="hero-bg-img"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-flag-row">
+            <svg
+              class="hero-flag-svg"
+              viewBox="0 0 64 32"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <rect width="64" height="32" fill="#ffffff" />
+              <rect width="16" height="32" fill="#c8102e" />
+              <rect x="48" width="16" height="32" fill="#c8102e" />
+              <path
+                fill="#c8102e"
+                d="M32 5.2l1.8 4.4 3.4-.9-1.4 4.7 3.6-1.3-.8 2.3 3.7 1.7-1.4 1.6.9 2.4-4.7-.5.5 2.4-4.1-.7-.2 5h-2.6l-.2-5-4.1.7.5-2.4-4.7.5.9-2.4-1.4-1.6 3.7-1.7-.8-2.3 3.6 1.3-1.4-4.7 3.4.9z"
+              />
+            </svg>
+            <span>Independent Information &amp; Application Confirmation Portal</span>
+          </div>
+
+          <h1 class="hero-title">Welcome to Canada</h1>
+          <p class="hero-subtitle">
+            Explore Canada’s diverse regions, major destination cities, education and career pathways,
+            and review public application status records synchronized in real time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#application-status" class="btn btn-primary hero-btn">Check Application Status</a>
+            <a href="#cities" class="btn btn-ghost-light hero-btn">Explore Canadian Cities</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Required Authenticity & Legal Disclaimer -->
+      <aside class="disclaimer-band" aria-label="Legal disclaimer">
+        <div class="container disclaimer-inner">
+          <svg
+            class="disclaimer-icon"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <p style="margin: 0;">
+            <strong>Independent Portal Notice:</strong> This is an independent information and application record portal.
+            It is not affiliated with or operated by the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC).
+            Application records displayed here are not official immigration approvals, visas, or government-issued confirmations.
+          </p>
+        </div>
+      </aside>
+
+      <!-- About Canada Section -->
+      <section id="about-canada" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Life &amp; Opportunity</p>
+            <h2 class="section-title">About Canada</h2>
+            <p class="section-lead">
+              Spanning ten provinces and three territories from the Atlantic to the Pacific,
+              Canada combines stable public institutions with dynamic urban economies and vast natural landscapes.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-item">
+              <span class="about-index">01. Geography</span>
+              <h3 class="about-heading">Vast Natural Landscapes</h3>
+              <p class="about-copy">
+                As the world’s second-largest country by landmass, Canada encompasses coastal fjords,
+                the Great Lakes basin, fertile prairies, boreal forests, and the Rocky Mountain range.
+              </p>
+            </article>
+
+            <article class="about-item">
+              <span class="about-index">02. Education</span>
+              <h3 class="about-heading">Education Opportunities</h3>
+              <p class="about-copy">
+                Publicly funded K–12 schooling alongside internationally recognized research universities,
+                polytechnics, and skilled-trades colleges in both English and French.
+              </p>
+            </article>
+
+            <article class="about-item">
+              <span class="about-index">03. Healthcare</span>
+              <h3 class="about-heading">Universal Healthcare System</h3>
+              <p class="about-copy">
+                Provincial and territorial health insurance plans provide residents with access to
+                medically necessary hospital and physician services funded through public taxation.
+              </p>
+            </article>
+
+            <article class="about-item">
+              <span class="about-index">04. Employment</span>
+              <h3 class="about-heading">Employment Opportunities</h3>
+              <p class="about-copy">
+                Strong demand across software engineering, healthcare, skilled trades, clean energy,
+                finance, and logistics supports long-term career progression across regions.
+              </p>
+            </article>
+
+            <article class="about-item">
+              <span class="about-index">05. Society</span>
+              <h3 class="about-heading">Multicultural Society</h3>
+              <p class="about-copy">
+                Communities across Canada welcome languages, traditions, and civic participation from
+                every region of the world under official bilingualism and multiculturalism policies.
+              </p>
+            </article>
+
+            <article class="about-item">
+              <span class="about-index">06. Livability</span>
+              <h3 class="about-heading">High Quality of Life</h3>
+              <p class="about-copy">
+                Clean urban environments, extensive public parks, reliable municipal transit networks,
+                and strong civic safety standards anchor everyday life for families and newcomers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Canadian Cities Section -->
+      <section id="cities" class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Destination Guides</p>
+            <h2 class="section-title">Canadian Cities</h2>
+            <p class="section-lead">
+              Explore six major Canadian metropolitan hubs—each offering distinct industries,
+              universities, neighborhoods, and settlement environments.
+            </p>
+          </div>
+
+          <div class="cities-grid">
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_toronto_skyline_1795679947252.jpg"
+                  alt="Toronto skyline and CN Tower beside Lake Ontario"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Toronto · Ontario</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">Ontario · Financial &amp; Commercial Hub</div>
+                <h3 class="city-name">Toronto</h3>
+                <p class="city-desc">Business, finance, and employment opportunities.</p>
+                <button type="button" class="city-read-more" data-city-id="toronto">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_vancouver_coast_1795679849924.jpg"
+                  alt="Vancouver Coal Harbour waterfront and Coast Mountains"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Vancouver · British Columbia</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">British Columbia · Pacific Gateway</div>
+                <h3 class="city-name">Vancouver</h3>
+                <p class="city-desc">Nature, technology, and coastal lifestyle.</p>
+                <button type="button" class="city-read-more" data-city-id="vancouver">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_montreal_historic_1795679974761.jpg"
+                  alt="Old Montreal cobblestone street and downtown skyline"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Montreal · Quebec</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">Quebec · Bilingual Metropolis</div>
+                <h3 class="city-name">Montreal</h3>
+                <p class="city-desc">Culture, education, and French-speaking communities.</p>
+                <button type="button" class="city-read-more" data-city-id="montreal">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_ottawa_parliament_1795679849198.jpg"
+                  alt="Parliament Hill in Ottawa overlooking the Ottawa River"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Ottawa · Ontario</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">Ontario · National Capital Region</div>
+                <h3 class="city-name">Ottawa</h3>
+                <p class="city-desc">Canada's capital and government institutions.</p>
+                <button type="button" class="city-read-more" data-city-id="ottawa">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_calgary_bow_1795679975335.jpg"
+                  alt="Calgary Peace Bridge, Bow River, and Rocky Mountains"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Calgary · Alberta</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">Alberta · Foothills Business Center</div>
+                <h3 class="city-name">Calgary</h3>
+                <p class="city-desc">Energy, business, and outdoor lifestyle.</p>
+                <button type="button" class="city-read-more" data-city-id="calgary">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="city-card">
+              <div class="city-media">
+                <img
+                  src="/src/assets/images/city_edmonton_valley_1795679975886.jpg"
+                  alt="Edmonton skyline and Walterdale Bridge above river valley parkland"
+                  class="city-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="city-fallback">Edmonton · Alberta</div>
+              </div>
+              <div class="city-body">
+                <div class="city-meta">Alberta · Provincial Capital</div>
+                <h3 class="city-name">Edmonton</h3>
+                <p class="city-desc">Education, employment, and cultural attractions.</p>
+                <button type="button" class="city-read-more" data-city-id="edmonton">
+                  <span>Read More</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Immigration Application Records Section -->
+      <section id="application-status" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Public Confirmation Directory</p>
+            <h2 class="section-title">Immigration Application Records</h2>
+            <p class="section-lead">
+              Select any applicant row below to inspect authorized record details.
+              Updates made by portal administrators appear automatically in real time.
+            </p>
+          </div>
+
+          <!-- Supabase Connection Configuration Panel (Shown when credentials are missing or toggled) -->
+          <div id="supabase-config-panel" class="config-card is-hidden">
+            <h3 class="config-title">Supabase Connection Configuration</h3>
+            <p class="config-desc">
+              Enter your Supabase Project URL and public Anon / Publishable Key to connect this portal to your database.
+              Never enter a <code>service_role</code> key in browser settings.
+            </p>
+            <form id="supabase-config-form">
+              <div class="config-grid">
+                <div class="form-field">
+                  <label for="supabase-url-input" class="form-label">Supabase Project URL</label>
+                  <input
+                    id="supabase-url-input"
+                    type="url"
+                    class="form-input"
+                    placeholder="https://your-project-id.supabase.co"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="supabase-key-input" class="form-label">Supabase Anon / Publishable Key</label>
+                  <input
+                    id="supabase-key-input"
+                    type="password"
+                    class="form-input"
+                    placeholder="eyJhbGciOi..."
+                    required
+                  />
+                </div>
+              </div>
+              <div class="config-actions">
+                <button type="submit" class="btn btn-primary">Save &amp; Connect</button>
+                <button type="button" id="supabase-config-clear" class="btn btn-outline">Clear Saved Key</button>
+              </div>
+              <div id="supabase-config-feedback" class="form-feedback" role="status"></div>
+            </form>
+          </div>
+
+          <div class="records-toolbar">
+            <div class="records-search-wrap">
+              <svg
+                class="records-search-icon"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="records-search" class="sr-only">Search applicant records by name</label>
+              <input
+                id="records-search"
+                type="search"
+                class="records-search-input"
+                placeholder="Search applicants by name or location..."
+              />
+            </div>
+
+            <div class="records-filter-group" role="tablist" aria-label="Filter by application status">
+              <button type="button" class="filter-tab is-active" data-status-filter="all">All</button>
+              <button type="button" class="filter-tab" data-status-filter="confirmed">Confirmed</button>
+              <button type="button" class="filter-tab" data-status-filter="pending">Pending</button>
+              <button type="button" class="filter-tab" data-status-filter="rejected">Rejected</button>
+            </div>
+          </div>
+
+          <div class="records-summary-bar">
+            <span id="records-count" class="records-count">Checking database connection...</span>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <button type="button" id="refresh-records-btn" class="records-config-trigger">Refresh Records</button>
+              <button type="button" id="toggle-config-btn" class="records-config-trigger">Supabase Settings</button>
+            </div>
+          </div>
+
+          <!-- Vertical Column Record List (1 Applicant Per Row) -->
+          <div id="records-list" class="records-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section-subtle">
+        <div class="container">
+          <div class="contact-layout">
+            <div>
+              <p class="section-kicker">Portal Inquiries</p>
+              <h2 class="section-title">Contact Portal Administration</h2>
+              <p class="section-lead">
+                Need a correction to a published record, privacy visibility update, or portal assistance?
+                Send an inquiry directly to the portal administrators.
+              </p>
+
+              <div class="contact-info-list">
+                <div class="contact-info-item">
+                  <span class="contact-info-label">Portal Scope</span>
+                  <span class="contact-info-value">Independent Application Record Directory</span>
+                </div>
+                <div class="contact-info-item">
+                  <span class="contact-info-label">Privacy Standard</span>
+                  <span class="contact-info-value">Phone numbers always private · Passports admin-gated</span>
+                </div>
+                <div class="contact-info-item" style="border-bottom: none;">
+                  <span class="contact-info-label">Administrator Console</span>
+                  <span class="contact-info-value">
+                    <a href="/admin.html" style="color: var(--accent-red); text-decoration: underline;">
+                      Open Admin Portal →
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-card">
+              <form id="contact-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-grid form-grid-2">
+                    <div class="form-field">
+                      <label for="contact-name" class="form-label">Full Name</label>
+                      <input
+                        id="contact-name"
+                        type="text"
+                        class="form-input"
+                        placeholder="Jane Doe"
+                        required
+                      />
+                    </div>
+                    <div class="form-field">
+                      <label for="contact-email" class="form-label">Email Address</label>
+                      <input
+                        id="contact-email"
+                        type="email"
+                        class="form-input"
+                        placeholder="you@example.com"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contact-subject" class="form-label">Subject</label>
+                    <input
+                      id="contact-subject"
+                      type="text"
+                      class="form-input"
+                      placeholder="Record inquiry or visibility request"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contact-message" class="form-label">Message</label>
+                    <textarea
+                      id="contact-message"
+                      class="form-textarea"
+                      placeholder="Provide details regarding your inquiry..."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div>
+                    <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+                  </div>
+                </div>
+                <div id="contact-feedback" class="form-feedback" role="status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <div class="footer-brand">
+              <svg
+                class="brand-flag"
+                viewBox="0 0 64 32"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <rect width="64" height="32" fill="#ffffff" />
+                <rect width="16" height="32" fill="#c8102e" />
+                <rect x="48" width="16" height="32" fill="#c8102e" />
+                <path
+                  fill="#c8102e"
+                  d="M32 5.2l1.8 4.4 3.4-.9-1.4 4.7 3.6-1.3-.8 2.3 3.7 1.7-1.4 1.6.9 2.4-4.7-.5.5 2.4-4.1-.7-.2 5h-2.6l-.2-5-4.1.7.5-2.4-4.7.5.9-2.4-1.4-1.6 3.7-1.7-.8-2.3 3.6 1.3-1.4-4.7 3.4.9z"
+                />
+              </svg>
+              <span>Canada Immigration Portal</span>
+            </div>
+            <p class="footer-desc">
+              Independent Canadian settlement guide and real-time public application confirmation directory.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Portal Sections</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about-canada">About Canada</a></li>
+              <li><a href="#cities">Canadian Cities</a></li>
+              <li><a href="#application-status">Application Status</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Administration</h3>
+            <ul class="footer-links">
+              <li><a href="/admin.html">Admin Dashboard</a></li>
+              <li><a href="#application-status">Public Record Lookup</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p style="margin: 0;">
+            This is an independent information and application record portal. It is not affiliated with or operated by the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). Application records displayed here are not official immigration approvals, visas, or government-issued confirmations.
+          </p>
+          <p style="margin: 0;">&copy; 2026 Canada Immigration Portal. Independent Record Management System.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Applicant Details Modal -->
+    <div id="applicant-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="applicant-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="applicant-modal-title" class="modal-title">Applicant Record Details</h3>
+          <button type="button" id="applicant-modal-close" class="modal-close" aria-label="Close applicant details">✕</button>
+        </div>
+        <div id="applicant-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- City Details Modal -->
+    <div id="city-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="city-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="city-modal-title" class="modal-title">City Overview</h3>
+          <button type="button" id="city-modal-close" class="modal-close" aria-label="Close city overview">✕</button>
+        </div>
+        <div id="city-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

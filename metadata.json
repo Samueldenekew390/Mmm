@@ -1,0 +1,6 @@
+{
+  "name": "Canada Immigration Portal",
+  "description": "Independent Canada immigration information and application status confirmation portal powered by vanilla HTML, CSS, JavaScript, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
